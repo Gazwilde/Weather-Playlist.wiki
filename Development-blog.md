@@ -10,7 +10,7 @@ Research undertaken by Spotify suggests the correlation between the weather and 
 
 It seems apparent based on this research that utilising the current weather to choose music playlists could amplify a persons mood. 
 
-The concept of the Weather-Playlist is based on these findings and other research looking at wether this already exists. In 2008 there was a company called Songza who was eventually sold to Google and now no longer exists as a weather/mood related service, and then currently, there is Climatune by Spotify (accuweather 2017). Both of these use the weather to create mood relevant playlists. Climatune creates playlists based on what others listen to based on any given weather.   
+The concept of the Weather-Playlist is based on these findings and other research looking at wether this already exists. In 2008 there was a company called Songza who was eventually sold to Google and now no longer exists as a weather/mood related service (Business Insider 2014), and then currently, there is Climatune by Spotify (accuweather 2017). Both of these use the weather to create mood relevant playlists. Climatune creates playlists based on what others listen to based on any given weather.   
 
 Weather-Playlist is designed to take elements of Climatune and Songza but create a more bespoke experience.
  
