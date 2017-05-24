@@ -1,1 +1,3 @@
-In 
+There are two companies who have created something similar to the Weather-Playlist. In 2008 American interface designer Aza Raskin sold the rights to his music meta search tool 'Songza', to Amazon Backed online music store Amie Street. It was then acquired by Google who wanted to integrate it into Google Play. This was to rival other platforms such as Spotify and Apple. Songza was designed to use meta data to create music based on mood and weather. In December 2015 Goolge Play Google Play replaced Songza with general themed playlists (Wired 2015). 
+
+Spotify have also 
