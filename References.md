@@ -1,5 +1,5 @@
-http://www.businessinsider.com/songza-weather-music-recommendations-2014-3?IR=T
+Business Insider (2014) http://www.businessinsider.com/songza-weather-music-recommendations-2014-3?IR=T
 
-https://www.recode.net/2015/12/2/11621090/google-is-folding-all-of-songza-into-play-music-but-songza-is-okay
+Accuweather (2017) http://www.accuweather.com/en/weather-news/accuweather-spotify-launch-climatune-to-produce-playlists-customized-to-weather/70000786
 
-http://www.accuweather.com/en/weather-news/accuweather-spotify-launch-climatune-to-produce-playlists-customized-to-weather/70000786
+Wired (2015) https://www.wired.com/2015/12/songza-is-dead-but-it-lives-on-within-google-play-music/
