@@ -6,8 +6,7 @@ The Patch works by bringing live data from a weather website using a JIT.UIDI
 
 How often this data is updated is controlled by a metro that controls a bang. 
 
-https://github.com/Gazwilde/Weather-Playlist/blob/master/metro.png
-
+![](https://github.com/Gazwilde/Weather-Playlist/blob/master/metro.png)
 
 
 
