@@ -36,3 +36,16 @@ Upon entering the sub patch the number goes through a bang that can be accessed 
 This Final number is then fed into the player which played the corresponding song 
 
 ![](https://github.com/Gazwilde/Weather-Playlist/blob/master/player.png)
+
+Songs can be added to the play list by dragging and dropping them into the Player.
+Before dragging them in they need to be scored on how they relate to different weather.
+
+![](https://github.com/Gazwilde/Weather-Playlist/blob/master/scoring%20.png)
+
+
+
+Presentation Mode
+
+![](https://github.com/Gazwilde/Weather-Playlist/blob/master/Screen%20Shot%202017-05-24%20at%2021.18.23.png)
+
+The presentation mode is the user interface GUI. This controls the the Application. In the GUI there is on/off top left, Volume top right, volume level centre, playlist bottom left and the bang to change song bottom right,
